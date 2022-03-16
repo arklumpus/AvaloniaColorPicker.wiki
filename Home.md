@@ -1,4 +1,4 @@
-#AvaloniaColorPicker: a color picker for Avalonia
+## AvaloniaColorPicker: a color picker for Avalonia
 
 <img align="right" width="256" src="https://raw.githubusercontent.com/arklumpus/AvaloniaColorPicker/main/icon.svg" />
 
