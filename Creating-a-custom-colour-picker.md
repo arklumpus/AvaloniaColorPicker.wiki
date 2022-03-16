@@ -71,22 +71,22 @@ In summary:
 You can combine these controls to create a custom colour picker interface. To do this, arrange the controls as you see fit (e.g., inside a `Grid` or a `StackPanel`), and include everything within a `CustomColorPicker` control:
 
 ```XAML
-<colorpicker:CustomColorPicker Margin="10">
+<colorpicker:CustomColorPicker Margin="10" ColorSpace="RGB">
   <Grid HorizontalAlignment="Center">
     <Grid.ColumnDefinitions>
-    <ColumnDefinition Width="Auto" />
-    <ColumnDefinition Width="180" />
+      <ColumnDefinition Width="Auto" />
+      <ColumnDefinition Width="180" />
     </Grid.ColumnDefinitions>
-    
-    <colorpicker:ColorCanvasControls IsAlphaVisible="False" ColorSpace="RGB" Margin="0,15,0,15" />
-    
+      
+    <colorpicker:ColorCanvasControls IsAlphaVisible="False" Margin="0,15,0,15" />
+      
     <StackPanel Grid.Column="1" VerticalAlignment="Center" Margin="5,0,0,0">
-    <colorpicker:ColorComponentSelector ColorSpace="RGB" />
-    <colorpicker:CurrentColorPreview Margin="0,10,0,0" />
-    <colorpicker:RGBControls Margin="0,10,0,0" />
-    <colorpicker:HexControl Margin="0,10,0,0" />
+      <colorpicker:ColorComponentSelector />
+      <colorpicker:CurrentColorPreview Margin="0,10,0,0" />
+      <colorpicker:RGBControls Margin="0,10,0,0" />
+      <colorpicker:HexControl Margin="0,10,0,0" />
     </StackPanel>
-    
+      
   </Grid>
 </colorpicker:CustomColorPicker>
 ```
