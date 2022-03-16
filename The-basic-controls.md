@@ -4,12 +4,16 @@ The basic controls included in the AvaloniaColorPicker library are:
 * The `ColorPickerWindow`, which is a `Window` containing a `ColorPicker` and two buttons (`OK` and `Cancel`) on which the user can click to confirm/cancel their selection.
 * The `ColorButton` control, which is a button that, when clicked, lets users choose a colour from the last palette they selected.
 
-To use any control in the library, you need to add the `xmlns` attribute for the `AvaloniaColorPicker` namespace in the root element of your XAML file, e.g.:
+To use any control in the library, you need to add the `xmlns` attribute for the `AvaloniaColorPicker` namespace in the root element of your XAML file, and/or the relevant `using` directive in your C# code, e.g.:
 
 ```XAML
 <Window ...
         xmlns:colorpicker="clr-namespace:AvaloniaColorPicker;assembly=AvaloniaColorPicker"
         ...>
+```
+
+```CSharp
+using AvaloniaColorPicker;
 ```
 
 ## `ColorPicker`
